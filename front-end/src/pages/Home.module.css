@@ -1,0 +1,12 @@
+.home {
+  text-align: center;
+  padding-block: var(--size-500);
+}
+
+.hero-header {
+  font-size: calc(var(--fs-900) + 25px);
+}
+
+.hero-text {
+  color: #4c4949;
+}

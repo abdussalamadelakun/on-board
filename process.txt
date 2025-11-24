@@ -1,0 +1,57 @@
+MIJIsJx4ujH5vzu7
+mongodb+srv://drudgestuffs_db_user:MIJIsJx4ujH5vzu7@on-board-cluster.cu2gxjk.mongodb.net/?appName=on-board-cluster
+
+
+use case
+entity relationship
+class 
+activity
+
+
+user 
+- create room
+ - specify number 
+ - waiting 
+ - start game 
+- join room  
+
+
+game room 
+- id 
+- players with cards and turn flag 
+- // game state 
+- market 
+- inital card 
+
+
+establish socket connection - click create room - generate game room id (save locally) - save to database - join room - 
+
+invite link 
+establish socket connection - join room - save room id locally 
+
+start game - check game room state in db - no more joiners - give out card randomly
+
+start game - emit start event - give out cards randomly - render allocated cards in frontend 
+
+
+no turn property? 
+
+
+// wagwan check the db  
+
+knocking
+
+checking
+
+json web token authentication ?
+
+
+
+gameRoomState : {players: [{id: text, turn: bool, cards:[]}], market: [], initialcard: card}
+
+
+
+general notes 
+
+- think big pictures first (front-endish) to limit path and guide and facilitate reasoning 
+- the above may almost reduce switching time thereby improving writing time 
